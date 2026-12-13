@@ -4,7 +4,7 @@
 **Category:** Tools & Utilities
 **Platforms:** Pebble 2 Duo, Pebble Time 2, Pebble Round 2, Pebble Time /
 Time Steel / Time Round, Pebble 2 (not the original Pebble / Steel)
-**Source:** https://github.com/<you>/leggle
+**Source:** https://github.com/CATEIN/leggle
 
 ## Description (under 1600 characters)
 
