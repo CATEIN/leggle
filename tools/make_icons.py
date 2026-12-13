@@ -212,7 +212,7 @@ def banner(path):
     d.text((182, 70), 'Leggle', font=font(76), fill=(30, 30, 30))
     d.text((186, 166), 'LEGO instructions,', font=font(24), fill=(60, 60, 60))
     d.text((186, 196), 'step by step, on your Pebble', font=font(24), fill=(60, 60, 60))
-    shot = os.path.join(ROOT, 'store', 'screenshots', 'emery', '3_step.png')
+    shot = os.path.join(ROOT, 'store', 'screenshots', 'emery', '5_parrot_zoom.png')
     if os.path.exists(shot):
         s = Image.open(shot).convert('RGB')
         s = s.resize((s.size[0] * 17 // 20, s.size[1] * 17 // 20), Image.LANCZOS)
