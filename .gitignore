@@ -1,0 +1,6 @@
+# Pebble build output
+build/
+.lock-waf*
+*.pbw
+node_modules/
+__pycache__/

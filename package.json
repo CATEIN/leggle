@@ -1,0 +1,80 @@
+{
+  "name": "leggle",
+  "author": "CATEIN",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app"
+  ],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Leggle",
+    "uuid": "2e7fc226-e008-4fe6-a360-6a19023f2682",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": [],
+    "usesPermissions": [
+      {
+        "name": "Internet",
+        "parameters": {
+          "domains": [
+            "www.lego.com"
+          ]
+        }
+      }
+    ],
+    "messageKeys": [
+      "CMD",
+      "SET",
+      "TEXT",
+      "LOC",
+      "FROM",
+      "DIR",
+      "BOOKLET",
+      "STEP",
+      "PURPOSE",
+      "ZOOM",
+      "MAXB",
+      "XFER",
+      "W",
+      "H",
+      "FMT",
+      "PALETTE",
+      "TOTAL",
+      "OFFSET",
+      "DATA",
+      "LABEL",
+      "PAGE",
+      "PAGES",
+      "COUNT",
+      "ERR",
+      "INBOX",
+      "COLOR",
+      "ROUND",
+      "NAME",
+      "YEAR",
+      "PIECES"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "IMAGE_MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        }
+      ]
+    }
+  }
+}
